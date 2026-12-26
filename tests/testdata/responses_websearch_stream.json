@@ -1,0 +1,17 @@
+[
+  {"type":"response.created","sequence_number":0,"response":{"id":"resp_ws_01","object":"response","created_at":1741476774,"status":"in_progress","model":"gpt-5","output":[]}},
+  {"type":"response.in_progress","sequence_number":1,"response":{"id":"resp_ws_01","object":"response","created_at":1741476774,"status":"in_progress","model":"gpt-5","output":[]}},
+  {"type":"response.output_item.added","sequence_number":2,"output_index":0,"item":{"id":"ws_01","type":"web_search_call","status":"in_progress"}},
+  {"type":"response.web_search_call.in_progress","sequence_number":3,"output_index":0,"item_id":"ws_01"},
+  {"type":"response.web_search_call.searching","sequence_number":4,"output_index":0,"item_id":"ws_01"},
+  {"type":"response.web_search_call.completed","sequence_number":5,"output_index":0,"item_id":"ws_01"},
+  {"type":"response.output_item.done","sequence_number":6,"output_index":0,"item":{"id":"ws_01","type":"web_search_call","status":"completed","action":{"type":"search","query":"weather NYC today"}}},
+  {"type":"response.output_item.added","sequence_number":7,"output_index":1,"item":{"id":"msg_01","type":"message","status":"in_progress","role":"assistant","content":[]}},
+  {"type":"response.content_part.added","sequence_number":8,"item_id":"msg_01","output_index":1,"content_index":0,"part":{"type":"output_text","text":"","annotations":[]}},
+  {"type":"response.output_text.delta","sequence_number":9,"item_id":"msg_01","output_index":1,"content_index":0,"delta":"NYC is 18C and clear."},
+  {"type":"response.output_text.annotation.added","sequence_number":10,"item_id":"msg_01","output_index":1,"content_index":0,"annotation_index":0,"annotation":{"type":"url_citation","url":"https://weather.example/nyc","title":"NYC Weather","start_index":0,"end_index":21}},
+  {"type":"response.output_text.done","sequence_number":11,"item_id":"msg_01","output_index":1,"content_index":0,"text":"NYC is 18C and clear."},
+  {"type":"response.content_part.done","sequence_number":12,"item_id":"msg_01","output_index":1,"content_index":0,"part":{"type":"output_text","text":"NYC is 18C and clear.","annotations":[{"type":"url_citation","url":"https://weather.example/nyc","title":"NYC Weather","start_index":0,"end_index":21}]}},
+  {"type":"response.output_item.done","sequence_number":13,"output_index":1,"item":{"id":"msg_01","type":"message","status":"completed","role":"assistant","content":[{"type":"output_text","text":"NYC is 18C and clear."}]}},
+  {"type":"response.completed","sequence_number":14,"response":{"id":"resp_ws_01","object":"response","created_at":1741476774,"status":"completed","model":"gpt-5","output":[],"usage":{"input_tokens":250,"input_tokens_details":{"cached_tokens":50},"output_tokens":48,"output_tokens_details":{"reasoning_tokens":0},"total_tokens":298}}}
+]

@@ -1,0 +1,17 @@
+# Binaries & build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Profiling outputs
+*.prof
+*.pprof
+
+# IDE
+.idea/
+.vscode/
+.DS_Store

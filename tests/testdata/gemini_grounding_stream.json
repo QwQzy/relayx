@@ -1,0 +1,5 @@
+[
+  {"responseId":"gem_stream_01","modelVersion":"gemini-2.5-pro","candidates":[{"index":0,"content":{"role":"model","parts":[{"text":"Thinking about NYC weather.","thought":true,"thoughtSignature":"gem_sig_01"}]}}]},
+  {"responseId":"gem_stream_01","modelVersion":"gemini-2.5-pro","candidates":[{"index":0,"content":{"role":"model","parts":[{"text":"NYC is 18C and clear."}]},"groundingMetadata":{"webSearchQueries":["weather NYC today"],"groundingChunks":[{"web":{"uri":"https://weather.example/nyc","title":"NYC Weather"}}]}}]},
+  {"responseId":"gem_stream_01","modelVersion":"gemini-2.5-pro","candidates":[{"index":0,"content":{"role":"model","parts":[]},"finishReason":"STOP"}],"usageMetadata":{"promptTokenCount":250,"candidatesTokenCount":36,"thoughtsTokenCount":12,"cachedContentTokenCount":50,"totalTokenCount":298}}
+]

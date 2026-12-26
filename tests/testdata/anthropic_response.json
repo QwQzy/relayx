@@ -1,0 +1,57 @@
+{
+  "id": "msg_019xRealWireFixture",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-4-5-20250929",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "The user wants to check the latest Go version and run a weather lookup.",
+      "signature": "ErUBCkYIBBgCIkA1z9eRealSignaturePayload=="
+    },
+    {
+      "type": "text",
+      "text": "Let me look that up for you.",
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "url": "https://go.dev/dl/",
+          "title": "All releases - The Go Programming Language",
+          "cited_text": "go1.26.10"
+        }
+      ]
+    },
+    {
+      "type": "server_tool_use",
+      "id": "srvtoolu_014hJH82Qum7Td6UV8gDXThB",
+      "name": "web_search",
+      "input": {
+        "query": "weather NYC today"
+      }
+    },
+    {
+      "type": "tool_use",
+      "id": "toolu_01A09q90qw90lq917835lq9",
+      "name": "crm__get_customer",
+      "input": {
+        "customer_id": "cus_42"
+      }
+    }
+  ],
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "usage": {
+    "input_tokens": 180,
+    "cache_creation_input_tokens": 60,
+    "cache_read_input_tokens": 120,
+    "output_tokens": 95,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 40,
+      "ephemeral_1h_input_tokens": 20
+    },
+    "server_tool_use": {
+      "web_search_requests": 1
+    },
+    "service_tier": "standard"
+  }
+}
